@@ -12,7 +12,6 @@ on:
     paths:
       - "snake/**"
       - ".github/workflows/snake.yml"
-      - "README.md"
 
 jobs:
   generate:
@@ -24,6 +23,8 @@ jobs:
     steps:
       - name: checkout
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: setup node
         uses: actions/setup-node@v4
@@ -43,7 +44,7 @@ jobs:
           GITHUB_USER: ${{ github.repository_owner }}
         run: npm run generate
 
-      - name: push snake svg to the output branch
+      - name: publish to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
@@ -51,7 +52,20 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: purge jsDelivr cache
+      - name: update assets on main for profile README
         run: |
-          curl -fsS "https://purge.jsdelivr.net/gh/K0DDO/k0ddo@output/snake-v7.svg" || true
-          curl -fsS "https://purge.jsdelivr.net/gh/K0DDO/k0ddo@output/snake-v7-dark.svg" || true
+          mkdir -p assets
+          cp dist/snake.svg assets/snake.svg
+          cp dist/snake-dark.svg assets/snake-dark.svg
+          # bust browser/camo cache by rewriting cache token in README
+          stamp=$(date -u +%Y%m%d%H%M%S)
+          sed -i -E "s/\?v=[A-Za-z0-9._-]*/?v=${stamp}/g" README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake.svg assets/snake-dark.svg README.md
+          if git diff --staged --quiet; then
+            echo "no asset changes"
+          else
+            git commit -m "chore: refresh snake assets [skip ci]"
+            git push
+          fi
