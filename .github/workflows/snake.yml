@@ -1,12 +1,18 @@
 name: generate snake
 
 on:
+  # GitHub can't see commits in other repos from here.
+  # Refresh several times a day so new contribution squares show up.
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+    paths:
+      - "snake/**"
+      - ".github/workflows/snake.yml"
+      - "README.md"
 
 jobs:
   generate:
@@ -44,3 +50,8 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: purge jsDelivr cache
+        run: |
+          curl -fsS "https://purge.jsdelivr.net/gh/K0DDO/k0ddo@output/snake-v6.svg" || true
+          curl -fsS "https://purge.jsdelivr.net/gh/K0DDO/k0ddo@output/snake-v6-dark.svg" || true

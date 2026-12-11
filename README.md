@@ -1,5 +1,6 @@
 ﻿### привет, я дима🍓
 
+<!-- snake refreshes on a schedule (every ~6h), not on every commit in other repos -->
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
