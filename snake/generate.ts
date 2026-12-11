@@ -40,20 +40,17 @@ const SIZE_HEAD = SIZE_CELL * 0.9;
 /** Tail tip ≈ old 4th segment (SIZE_DOT * 0.8 = 9.6), slightly smaller */
 const SIZE_TAIL = SIZE_DOT * 0.72;
 
-// GitHub contribution colors. Level 1 is slightly brighter than stock
-// `#0e4429` so 1-commit days stay readable at 12px in the SVG.
+// Official GitHub contribution calendar colors
 const PALETTES = {
   light: {
-    background: "#ffffff",
     colorDotBorder: "#1b1f230a",
     colorEmpty: "#ebedf0",
     colorDots: ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
   },
   dark: {
-    background: "#0d1117",
     colorDotBorder: "#1b1f230a",
     colorEmpty: "#161b22",
-    colorDots: ["#161b22", "#196c2e", "#006d32", "#26a641", "#39d353"],
+    colorDots: ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
   },
 };
 
@@ -395,17 +392,6 @@ function buildSvg(
     ${palette.colorDots.map((c, i) => `--c${i}:${c};`).join("")}
   }`);
 
-  // Match GitHub profile canvas so empty vs level-1 contrast is correct
-  elements.push(
-    h("rect", {
-      x: -SIZE_CELL,
-      y: -SIZE_CELL * 2,
-      width: svgW,
-      height: svgH,
-      fill: palette.background,
-    }),
-  );
-
   styles.push(`.c{
     shape-rendering:geometricPrecision;
     fill:var(--ce);
@@ -566,12 +552,7 @@ async function main() {
     githubToken: token,
   });
   const filled = cells.filter((c) => c.level > 0).length;
-  const byLevel = [0, 1, 2, 3, 4].map(
-    (l) => `${l}:${cells.filter((c) => c.level === l).length}`,
-  );
-  const lowCommits = cells.filter((c) => c.count === 1 || c.count === 2).length;
-  console.log(`cells: ${cells.length}, filled: ${filled}, levels {${byLevel.join(", ")}}`);
-  console.log(`days with 1–2 commits: ${lowCommits}`);
+  console.log(`cells: ${cells.length}, filled: ${filled}`);
 
   const grid = cellsToGrid(cells);
   console.log("computing snk food order");

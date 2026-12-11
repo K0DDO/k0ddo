@@ -63,28 +63,18 @@ export const getGithubUserContribution = async (
 
   return data.user.contributionsCollection.contributionCalendar.weeks.flatMap(
     ({ contributionDays }, x) =>
-      contributionDays.map((d) => {
-        const count = d.contributionCount;
-        // GitHub quartiles lump 1–2 commits into FIRST_QUARTILE (nearly invisible
-        // on a tiny SVG). Map by raw count so low-activity days stay visible and
-        // match the brightness steps of the real contribution graph more closely.
-        const levelFromCount =
-          count <= 0 ? 0 : count === 1 ? 1 : count === 2 ? 2 : count <= 5 ? 3 : 4;
-        const levelFromApi =
+      contributionDays.map((d) => ({
+        x,
+        y: d.weekday,
+        date: d.date,
+        count: d.contributionCount,
+        level:
           (d.contributionLevel === "FOURTH_QUARTILE" && 4) ||
           (d.contributionLevel === "THIRD_QUARTILE" && 3) ||
           (d.contributionLevel === "SECOND_QUARTILE" && 2) ||
           (d.contributionLevel === "FIRST_QUARTILE" && 1) ||
-          0;
-        return {
-          x,
-          y: d.weekday,
-          date: d.date,
-          count,
-          // any commit day must be >= 1; prefer count mapping for low activity
-          level: count > 0 ? Math.max(levelFromCount, 1) : levelFromApi,
-        };
-      }),
+          0,
+      })),
   );
 };
 
