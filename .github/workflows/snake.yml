@@ -53,5 +53,5 @@ jobs:
 
       - name: purge jsDelivr cache
         run: |
-          curl -fsS "https://purge.jsdelivr.net/gh/K0DDO/k0ddo@output/snake-v6.svg" || true
-          curl -fsS "https://purge.jsdelivr.net/gh/K0DDO/k0ddo@output/snake-v6-dark.svg" || true
+          curl -fsS "https://purge.jsdelivr.net/gh/K0DDO/k0ddo@output/snake-v7.svg" || true
+          curl -fsS "https://purge.jsdelivr.net/gh/K0DDO/k0ddo@output/snake-v7-dark.svg" || true

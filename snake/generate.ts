@@ -40,6 +40,7 @@ const SIZE_HEAD = SIZE_CELL * 0.9;
 /** Tail tip ≈ old 4th segment (SIZE_DOT * 0.8 = 9.6), slightly smaller */
 const SIZE_TAIL = SIZE_DOT * 0.72;
 
+// Official GitHub contribution calendar colors
 const PALETTES = {
   light: {
     colorDotBorder: "#1b1f230a",
@@ -49,7 +50,7 @@ const PALETTES = {
   dark: {
     colorDotBorder: "#1b1f230a",
     colorEmpty: "#161b22",
-    colorDots: ["#161b22", "#01311f", "#034525", "#0f6d31", "#00c647"],
+    colorDots: ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
   },
 };
 
@@ -566,8 +567,8 @@ async function main() {
   console.log(`frames: ${frames.length}, max length: ${maxLen}, eats: ${eats}`);
 
   await mkdir(OUT_DIR, { recursive: true });
-  const lightPath = path.join(OUT_DIR, "snake-v6.svg");
-  const darkPath = path.join(OUT_DIR, "snake-v6-dark.svg");
+  const lightPath = path.join(OUT_DIR, "snake-v7.svg");
+  const darkPath = path.join(OUT_DIR, "snake-v7-dark.svg");
   await writeFile(lightPath, buildSvg(cells, grid, frames, PALETTES.light), "utf8");
   await writeFile(darkPath, buildSvg(cells, grid, frames, PALETTES.dark), "utf8");
   console.log(`wrote ${lightPath}`);
