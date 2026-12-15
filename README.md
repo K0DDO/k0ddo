@@ -19,56 +19,59 @@
 
 ### проекты
 
-<br />
-
-#### [Knowledge_Management_System](https://github.com/K0DDO/Knowledge_Management_System)
-
-база знаний с ответами по документам и честной проверкой
-
-<p align="center">
-  <img src="assets/kms/succesful_answer.png" width="780" alt="KMS — ответ с источниками" />
-</p>
-
-<br />
-
-<p align="center">
-  <img src="assets/kms/main_page_5_files.png" width="380" alt="KMS — документы" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/kms/not_enough_information.png" width="380" alt="KMS — нужна проверка" />
-</p>
-
-<br /><br />
-
-#### [Subbery](https://github.com/K0DDO/Subbery)
-
-подписки, платежи и аналитика расходов
-
-<p align="center">
-  <img src="assets/subbery/overview.jpg" width="280" alt="Subbery — обзор" />
-</p>
-
-<br />
-
-<p align="center">
-  <img src="assets/subbery/subscriptions.jpg" width="260" alt="Subbery — подписки" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/subbery/analytics.jpg" width="260" alt="Subbery — аналитика" />
-</p>
-
-<br /><br />
-
-#### [SoundTaskbar](https://github.com/K0DDO/SoundTaskbar)
-
-медиа в таскбаре: лирика и несколько источников сразу
-
-<br />
-
-<p align="center">
-  <img src="assets/soundtaskbar/music_with_lyrics.png" width="720" alt="SoundTaskbar — трек с лирикой" />
-</p>
-
-<br />
-
-<p align="center">
-  <img src="assets/soundtaskbar/paused_music_and_live_stream.png" width="720" alt="SoundTaskbar — музыка и live" />
-</p>
+<!-- Variant A: mini-pins via HTML table (works in GitHub README) -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/K0DDO/Knowledge_Management_System">
+        <strong>Knowledge_Management_System</strong>
+      </a>
+      <br />
+      <sub>база знаний · Python</sub>
+      <br /><br />
+      <a href="https://github.com/K0DDO/Knowledge_Management_System">
+        <img
+          src="assets/kms/succesful_answer.png"
+          alt="Knowledge_Management_System preview"
+          width="340"
+        />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/K0DDO/Subbery">
+        <strong>Subbery</strong>
+      </a>
+      <br />
+      <sub>подписки · Dart</sub>
+      <br /><br />
+      <a href="https://github.com/K0DDO/Subbery">
+        <img
+          src="assets/subbery/overview.jpg"
+          alt="Subbery preview"
+          width="200"
+        />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" height="24"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/K0DDO/SoundTaskbar">
+        <strong>SoundTaskbar</strong>
+      </a>
+      <br />
+      <sub>медиа в таскбаре · C#</sub>
+      <br /><br />
+      <a href="https://github.com/K0DDO/SoundTaskbar">
+        <img
+          src="assets/soundtaskbar/music_with_lyrics.png"
+          alt="SoundTaskbar preview"
+          width="340"
+        />
+      </a>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
