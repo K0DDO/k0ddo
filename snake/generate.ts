@@ -374,7 +374,7 @@ function buildSvg(
   const width = grid.width;
   const height = grid.height;
   const svgW = (width + 2) * SIZE_CELL;
-  const svgH = (height + 5) * SIZE_CELL;
+  const svgH = (height + 2) * SIZE_CELL;
   const viewBox = [-SIZE_CELL, -SIZE_CELL * 2, svgW, svgH].join(" ");
   const maxLen = Math.max(...frames.map((f) => f.length), START_LEN);
 
@@ -432,35 +432,6 @@ function buildSvg(
       }),
     );
   }
-
-  const stack: { t: number; level: number }[] = [];
-  frames.forEach((f, i) => {
-    if (f.ate) stack.push({ t: i / n, level: f.level });
-  });
-  const stackY = (height + 2) * SIZE_CELL;
-  styles.push(`.u{
-    shape-rendering:geometricPrecision;
-    fill:var(--ce);
-    animation:none ${duration}ms linear infinite;
-  }`);
-  stack.forEach((s, i) => {
-    const id = `u${i.toString(36)}`;
-    styles.push(
-      `@keyframes ${id}{0%,${(s.t * 100).toFixed(3)}%{fill:var(--ce)} ${((s.t + 0.0008) * 100).toFixed(3)}%,100%{fill:var(--c${s.level})}}`,
-      `.u.${id}{animation-name:${id}}`,
-    );
-    elements.push(
-      h("rect", {
-        class: `u ${id}`,
-        x: i * (SIZE_DOT + 1),
-        y: stackY,
-        width: SIZE_DOT,
-        height: SIZE_DOT,
-        rx: DOT_RADIUS,
-        ry: DOT_RADIUS,
-      }),
-    );
-  });
 
   const segCount = Math.min(MAX_LEN, maxLen);
   styles.push(`.s{

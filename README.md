@@ -3,15 +3,15 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/K0DDO/k0ddo/main/assets/snake-dark.svg?v=20261214234431"
+    srcset="https://raw.githubusercontent.com/K0DDO/k0ddo/main/assets/snake-dark.svg?v=202612151425"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/K0DDO/k0ddo/main/assets/snake.svg?v=20261214234431"
+    srcset="https://raw.githubusercontent.com/K0DDO/k0ddo/main/assets/snake.svg?v=202612151425"
   />
   <img
     alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/K0DDO/k0ddo/main/assets/snake.svg?v=20261214234431"
+    src="https://raw.githubusercontent.com/K0DDO/k0ddo/main/assets/snake.svg?v=202612151425"
   />
 </picture>
 
