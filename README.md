@@ -19,59 +19,28 @@
 
 ### проекты
 
-<!-- Variant A: mini-pins via HTML table (works in GitHub README) -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/K0DDO/Knowledge_Management_System">
-        <strong>Knowledge_Management_System</strong>
-      </a>
-      <br />
-      <sub>база знаний · Python</sub>
-      <br /><br />
-      <a href="https://github.com/K0DDO/Knowledge_Management_System">
-        <img
-          src="assets/kms/succesful_answer.png"
-          alt="Knowledge_Management_System preview"
-          width="340"
-        />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/K0DDO/Subbery">
-        <strong>Subbery</strong>
-      </a>
-      <br />
-      <sub>подписки · Dart</sub>
-      <br /><br />
-      <a href="https://github.com/K0DDO/Subbery">
-        <img
-          src="assets/subbery/overview.jpg"
-          alt="Subbery preview"
-          width="200"
-        />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" height="24"></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/K0DDO/SoundTaskbar">
-        <strong>SoundTaskbar</strong>
-      </a>
-      <br />
-      <sub>медиа в таскбаре · C#</sub>
-      <br /><br />
-      <a href="https://github.com/K0DDO/SoundTaskbar">
-        <img
-          src="assets/soundtaskbar/music_with_lyrics.png"
-          alt="SoundTaskbar preview"
-          width="340"
-        />
-      </a>
-    </td>
-    <td width="50%"></td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="assets/pins-dark.png?v=202612151214"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="assets/pins-light.png?v=202612151214"
+    />
+    <img
+      src="assets/pins-light.png?v=202612151214"
+      alt="Knowledge_Management_System, Subbery, SoundTaskbar"
+      width="846"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/K0DDO/Knowledge_Management_System">Knowledge_Management_System</a>
+  ·
+  <a href="https://github.com/K0DDO/Subbery">Subbery</a>
+  ·
+  <a href="https://github.com/K0DDO/SoundTaskbar">SoundTaskbar</a>
+</p>
