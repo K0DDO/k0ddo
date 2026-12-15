@@ -19,19 +19,6 @@
 
 ### проекты
 
-<table cellspacing="0" cellpadding="0">
-<tr>
-<td valign="top">
-<a href="https://github.com/K0DDO/Knowledge_Management_System"><b>Knowledge_Management_System</b></a> · Python<br/>
-<a href="https://github.com/K0DDO/Knowledge_Management_System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/kms-dark.png?v=202612151305" /><source media="(prefers-color-scheme: light)" srcset="assets/shots/kms-light.png?v=202612151305" /><img alt="Knowledge_Management_System" src="assets/shots/kms-dark.png?v=202612151305" width="523" height="311" /></picture></a><br/><br/>
-<a href="https://github.com/K0DDO/SoundTaskbar"><b>SoundTaskbar</b></a> · C#<br/>
-<a href="https://github.com/K0DDO/SoundTaskbar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/sound-dark.png?v=202612151305" /><source media="(prefers-color-scheme: light)" srcset="assets/shots/sound-light.png?v=202612151305" /><img alt="SoundTaskbar" src="assets/shots/sound-dark.png?v=202612151305" width="523" height="142" /></picture></a>
-</td>
-<td valign="top">
-<a href="https://github.com/K0DDO/Subbery"><b>Subbery</b></a> · Dart<br/>
-<a href="https://github.com/K0DDO/Subbery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shots/subbery-dark.png?v=202612151305" /><source media="(prefers-color-scheme: light)" srcset="assets/shots/subbery-light.png?v=202612151305" /><img alt="Subbery" src="assets/shots/subbery-dark.png?v=202612151305" width="259" height="516" /></picture></a>
-</td>
-</tr>
-</table>
+<a href="https://github.com/K0DDO/Subbery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pins/subbery-dark.png?v=202612151320" /><source media="(prefers-color-scheme: light)" srcset="assets/pins/subbery-light.png?v=202612151320" /><img alt="Subbery" src="assets/pins/subbery-dark.png?v=202612151320" width="285" height="560" align="right" /></picture></a><a href="https://github.com/K0DDO/Knowledge_Management_System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pins/kms-dark.png?v=202612151320" /><source media="(prefers-color-scheme: light)" srcset="assets/pins/kms-light.png?v=202612151320" /><img alt="Knowledge_Management_System" src="assets/pins/kms-dark.png?v=202612151320" width="540" height="368" align="top" /></picture></a><a href="https://github.com/K0DDO/SoundTaskbar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pins/sound-dark.png?v=202612151320" /><source media="(prefers-color-scheme: light)" srcset="assets/pins/sound-light.png?v=202612151320" /><img alt="SoundTaskbar" src="assets/pins/sound-dark.png?v=202612151320" width="540" height="192" align="top" /></picture></a>
 
 <p align="center"><a href="https://github.com/K0DDO/Knowledge_Management_System">Knowledge_Management_System</a> · <a href="https://github.com/K0DDO/Subbery">Subbery</a> · <a href="https://github.com/K0DDO/SoundTaskbar">SoundTaskbar</a></p>
